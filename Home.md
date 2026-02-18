@@ -21,6 +21,8 @@ Since there isn't any special maven repository for this mod yet, you may either 
 
 Pandemonium Curse are gameplay modifiers in the Behemoths mod that affects specific entities or game mechanics, making the game more challenging. Players can vote on which curses to activate, and these curses modify entity behavior, stats, or spawn mechanics. This section will show you how to make them.
 
+You can also check out the [Behemoths' Cataclysm](https://github.com/AquexTheSeal/Behemoths-Cataclysm/tree/master/src/main/java/org/celestialworkshop/behemothscataclysm)'s source code if you want to!
+
 ---
 
 1. Setup a `DeferredRegister` for Pandemonium Curses using the `BMPandemoniumCurses.PANDEMONIUM_CURSES_KEY` resource key.
