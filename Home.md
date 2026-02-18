@@ -55,7 +55,7 @@ You can check for if a specific Pandemonium Curse is active through the static `
 
 **Example Implemenetation**
 
-This example code sets every single entity's HP to 100 as they spawn.
+This example code sets every single entity's HP to 100 as they spawn if a specific curse is active.
 
 ```java
 // This method triggers when an entity finalizes its spawning.
