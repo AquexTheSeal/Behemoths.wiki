@@ -32,6 +32,7 @@ Pandemonium Curse are gameplay modifiers in the Behemoths mod that affects speci
 ---
 
  2.  Register your curse into your `DefferedRegister`. Make sure it is registered properly into your workspace.
+
   ```java
  public static final RegistryObject<PandemoniumCurse> MY_CURSE =
      PANDEMONIUM_CURSES.register("my_curse_name", () -> new PandemoniumCurse(ModEntities.MY_ENTITY.get()));
@@ -53,6 +54,7 @@ You can check for if a specific Pandemonium Curse is active through the static `
 **Example Implemenetation**
 
 This example code sets every single entity's HP to 100 as they spawn.
+
 ```java
 // This method triggers when an entity finalizes its spawning.
 @SubscribeEvent
